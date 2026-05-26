@@ -1,0 +1,11 @@
+node_modules
+.npm-cache
+dist
+dist-server
+data
+.env
+*.log
+npm-debug.log*
+claude_desktop_config.json
+.git
+.gitignore
